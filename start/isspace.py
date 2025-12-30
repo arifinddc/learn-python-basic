@@ -1,0 +1,6 @@
+print('         '.isspace())
+
+"""
+Output:
+True
+"""
